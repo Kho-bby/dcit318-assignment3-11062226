@@ -1,0 +1,15 @@
+C:\Users\khobb\Desktop\dcit318-assignment3-11062226\MultiFunction\bin\Debug\net9.0\MultiFunction.exe
+C:\Users\khobb\Desktop\dcit318-assignment3-11062226\MultiFunction\bin\Debug\net9.0\MultiFunction.deps.json
+C:\Users\khobb\Desktop\dcit318-assignment3-11062226\MultiFunction\bin\Debug\net9.0\MultiFunction.runtimeconfig.json
+C:\Users\khobb\Desktop\dcit318-assignment3-11062226\MultiFunction\bin\Debug\net9.0\MultiFunction.dll
+C:\Users\khobb\Desktop\dcit318-assignment3-11062226\MultiFunction\bin\Debug\net9.0\MultiFunction.pdb
+C:\Users\khobb\Desktop\dcit318-assignment3-11062226\MultiFunction\obj\Debug\net9.0\MultiFunction.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\khobb\Desktop\dcit318-assignment3-11062226\MultiFunction\obj\Debug\net9.0\MultiFunction.AssemblyInfoInputs.cache
+C:\Users\khobb\Desktop\dcit318-assignment3-11062226\MultiFunction\obj\Debug\net9.0\MultiFunction.AssemblyInfo.cs
+C:\Users\khobb\Desktop\dcit318-assignment3-11062226\MultiFunction\obj\Debug\net9.0\MultiFunction.csproj.CoreCompileInputs.cache
+C:\Users\khobb\Desktop\dcit318-assignment3-11062226\MultiFunction\obj\Debug\net9.0\MultiFunction.sourcelink.json
+C:\Users\khobb\Desktop\dcit318-assignment3-11062226\MultiFunction\obj\Debug\net9.0\MultiFunction.dll
+C:\Users\khobb\Desktop\dcit318-assignment3-11062226\MultiFunction\obj\Debug\net9.0\refint\MultiFunction.dll
+C:\Users\khobb\Desktop\dcit318-assignment3-11062226\MultiFunction\obj\Debug\net9.0\MultiFunction.pdb
+C:\Users\khobb\Desktop\dcit318-assignment3-11062226\MultiFunction\obj\Debug\net9.0\MultiFunction.genruntimeconfig.cache
+C:\Users\khobb\Desktop\dcit318-assignment3-11062226\MultiFunction\obj\Debug\net9.0\ref\MultiFunction.dll
