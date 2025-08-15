@@ -39,7 +39,7 @@ namespace SchoolGradingSystem
         public MissingFieldException(string message) : base(message) { }
     }
 
-    // d) StudentResultProcessor
+    // d) StudentResultProcessor Class
     public class StudentResultProcessor
     {
         public List<Student> ReadStudentsFromFile(string inputFilePath)
@@ -48,7 +48,7 @@ namespace SchoolGradingSystem
 
             using (var reader = new StreamReader(inputFilePath))
             {
-                string line;
+                string? line;
                 int lineNumber = 1;
 
                 while ((line = reader.ReadLine()) != null)
